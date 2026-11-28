@@ -2110,6 +2110,50 @@
       "home": "PSG",
       "away": "Lorient",
       "frozen_at": "2026-11-28T02:22:51Z"
+    },
+    "559619": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 4,
+        "issue": "D",
+        "conf": 38
+      },
+      "proba": {
+        "v": 33,
+        "n": 29,
+        "d": 38
+      },
+      "eh": 1450,
+      "ea": 1537,
+      "home": "Auxerre",
+      "away": "Marseille",
+      "frozen_at": "2026-11-28T18:35:41Z"
+    },
+    "559618": {
+      "sh": 0,
+      "sa": 0,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 3,
+        "sa": 0,
+        "issue": "V",
+        "conf": 39
+      },
+      "proba": {
+        "v": 39,
+        "n": 29,
+        "d": 32
+      },
+      "eh": 1503,
+      "ea": 1537,
+      "home": "Toulouse",
+      "away": "Stade Rennais",
+      "frozen_at": "2026-11-28T18:35:41Z"
     }
   }
 }
