@@ -2154,6 +2154,28 @@
       "home": "Toulouse",
       "away": "Stade Rennais",
       "frozen_at": "2026-11-28T18:35:41Z"
+    },
+    "559615": {
+      "sh": 4,
+      "sa": 0,
+      "issue": "V",
+      "conf": 45,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 45,
+        "n": 28,
+        "d": 27
+      },
+      "eh": 1562,
+      "ea": 1537,
+      "home": "Olympique Lyon",
+      "away": "Monaco",
+      "frozen_at": "2026-11-29T00:09:52Z"
     }
   }
 }
