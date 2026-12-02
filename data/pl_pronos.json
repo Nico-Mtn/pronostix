@@ -2434,6 +2434,182 @@
       "home": "Coventry City",
       "away": "Ipswich Town",
       "frozen_at": "2026-11-30T23:49:26Z"
+    },
+    "560663": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 54,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 54,
+        "n": 27,
+        "d": 20
+      },
+      "eh": 1561,
+      "ea": 1450,
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560664": {
+      "sh": 4,
+      "sa": 3,
+      "issue": "V",
+      "conf": 41,
+      "second": {
+        "sh": 0,
+        "sa": 2,
+        "issue": "D",
+        "conf": 30
+      },
+      "proba": {
+        "v": 41,
+        "n": 29,
+        "d": 30
+      },
+      "eh": 1456,
+      "ea": 1469,
+      "home": "Hull City",
+      "away": "Nottingham",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560665": {
+      "sh": 3,
+      "sa": 2,
+      "issue": "V",
+      "conf": 50,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 50,
+        "n": 27,
+        "d": 22
+      },
+      "eh": 1475,
+      "ea": 1396,
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560669": {
+      "sh": 4,
+      "sa": 0,
+      "issue": "V",
+      "conf": 50,
+      "second": {
+        "sh": 3,
+        "sa": 3,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 50,
+        "n": 27,
+        "d": 23
+      },
+      "eh": 1604,
+      "ea": 1533,
+      "home": "Man City",
+      "away": "Leeds United",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560666": {
+      "sh": 2,
+      "sa": 1,
+      "issue": "V",
+      "conf": 46,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 46,
+        "n": 28,
+        "d": 26
+      },
+      "eh": 1523,
+      "ea": 1490,
+      "home": "Aston Villa",
+      "away": "Everton",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560667": {
+      "sh": 0,
+      "sa": 1,
+      "issue": "D",
+      "conf": 40,
+      "second": {
+        "sh": 3,
+        "sa": 1,
+        "issue": "V",
+        "conf": 31
+      },
+      "proba": {
+        "v": 31,
+        "n": 29,
+        "d": 40
+      },
+      "eh": 1544,
+      "ea": 1654,
+      "home": "Brentford",
+      "away": "Arsenal",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560670": {
+      "sh": 5,
+      "sa": 0,
+      "issue": "V",
+      "conf": 41,
+      "second": {
+        "sh": 0,
+        "sa": 1,
+        "issue": "D",
+        "conf": 30
+      },
+      "proba": {
+        "v": 41,
+        "n": 29,
+        "d": 30
+      },
+      "eh": 1488,
+      "ea": 1495,
+      "home": "Newcastle",
+      "away": "Man United",
+      "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560671": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 45,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 45,
+        "n": 28,
+        "d": 27
+      },
+      "eh": 1569,
+      "ea": 1539,
+      "home": "Bournemouth",
+      "away": "Brighton Hove",
+      "frozen_at": "2026-12-02T08:21:21Z"
     }
   }
 }
