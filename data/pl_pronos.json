@@ -2610,6 +2610,28 @@
       "home": "Bournemouth",
       "away": "Brighton Hove",
       "frozen_at": "2026-12-02T08:21:21Z"
+    },
+    "560662": {
+      "sh": 2,
+      "sa": 0,
+      "issue": "V",
+      "conf": 43,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 43,
+        "n": 28,
+        "d": 28
+      },
+      "eh": 1480,
+      "ea": 1468,
+      "home": "Tottenham",
+      "away": "Fulham",
+      "frozen_at": "2026-12-03T13:01:15Z"
     }
   }
 }
