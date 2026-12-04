@@ -2632,6 +2632,138 @@
       "home": "Tottenham",
       "away": "Fulham",
       "frozen_at": "2026-12-03T13:01:15Z"
+    },
+    "560676": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 1,
+        "issue": "D",
+        "conf": 38
+      },
+      "proba": {
+        "v": 34,
+        "n": 29,
+        "d": 38
+      },
+      "eh": 1482,
+      "ea": 1567,
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560673": {
+      "sh": 3,
+      "sa": 2,
+      "issue": "V",
+      "conf": 50,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 50,
+        "n": 27,
+        "d": 23
+      },
+      "eh": 1485,
+      "ea": 1413,
+      "home": "Man United",
+      "away": "Coventry City",
+      "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560674": {
+      "sh": 4,
+      "sa": 1,
+      "issue": "V",
+      "conf": 55,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 26
+      },
+      "proba": {
+        "v": 55,
+        "n": 26,
+        "d": 19
+      },
+      "eh": 1525,
+      "ea": 1401,
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560678": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 54,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 54,
+        "n": 27,
+        "d": 20
+      },
+      "eh": 1566,
+      "ea": 1455,
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560679": {
+      "sh": 2,
+      "sa": 1,
+      "issue": "V",
+      "conf": 57,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 26
+      },
+      "proba": {
+        "v": 57,
+        "n": 26,
+        "d": 17
+      },
+      "eh": 1531,
+      "ea": 1390,
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560680": {
+      "sh": 0,
+      "sa": 0,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 1,
+        "sa": 6,
+        "issue": "D",
+        "conf": 36
+      },
+      "proba": {
+        "v": 35,
+        "n": 29,
+        "d": 36
+      },
+      "eh": 1470,
+      "ea": 1542,
+      "home": "Nottingham",
+      "away": "Brighton Hove",
+      "frozen_at": "2026-12-04T19:30:55Z"
     }
   }
 }
