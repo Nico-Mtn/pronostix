@@ -2786,6 +2786,72 @@
       "home": "Brentford",
       "away": "Man City",
       "frozen_at": "2026-12-05T02:09:41Z"
+    },
+    "560675": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 48,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 48,
+        "n": 28,
+        "d": 24
+      },
+      "eh": 1497,
+      "ea": 1444,
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "frozen_at": "2026-12-05T19:00:12Z"
+    },
+    "560681": {
+      "sh": 4,
+      "sa": 1,
+      "issue": "V",
+      "conf": 43,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 43,
+        "n": 28,
+        "d": 28
+      },
+      "eh": 1482,
+      "ea": 1470,
+      "home": "Everton",
+      "away": "Fulham",
+      "frozen_at": "2026-12-05T19:00:12Z"
+    },
+    "560672": {
+      "sh": 0,
+      "sa": 5,
+      "issue": "D",
+      "conf": 47,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 25,
+        "n": 28,
+        "d": 47
+      },
+      "eh": 1478,
+      "ea": 1653,
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "frozen_at": "2026-12-05T19:00:12Z"
     }
   }
 }

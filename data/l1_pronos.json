@@ -2308,6 +2308,50 @@
       "home": "Paris FC",
       "away": "Le Mans",
       "frozen_at": "2026-12-05T02:09:37Z"
+    },
+    "559603": {
+      "sh": 1,
+      "sa": 2,
+      "issue": "D",
+      "conf": 44,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 28,
+        "n": 28,
+        "d": 44
+      },
+      "eh": 1401,
+      "ea": 1546,
+      "home": "Troyes",
+      "away": "Olympique Lyon",
+      "frozen_at": "2026-12-05T19:00:09Z"
+    },
+    "559608": {
+      "sh": 2,
+      "sa": 1,
+      "issue": "V",
+      "conf": 44,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 44,
+        "n": 28,
+        "d": 28
+      },
+      "eh": 1527,
+      "ea": 1513,
+      "home": "Stade Rennais",
+      "away": "Brest",
+      "frozen_at": "2026-12-05T19:00:09Z"
     }
   }
 }
