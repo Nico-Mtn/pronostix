@@ -2220,6 +2220,94 @@
       "home": "Lille",
       "away": "Auxerre",
       "frozen_at": "2026-12-04T19:30:45Z"
+    },
+    "559604": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 59,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 25
+      },
+      "proba": {
+        "v": 59,
+        "n": 25,
+        "d": 16
+      },
+      "eh": 1552,
+      "ea": 1392,
+      "home": "Monaco",
+      "away": "Angers SCO",
+      "frozen_at": "2026-12-05T02:09:37Z"
+    },
+    "559605": {
+      "sh": 4,
+      "sa": 1,
+      "issue": "V",
+      "conf": 62,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 24
+      },
+      "proba": {
+        "v": 62,
+        "n": 24,
+        "d": 14
+      },
+      "eh": 1555,
+      "ea": 1371,
+      "home": "RC Lens",
+      "away": "Le Havre",
+      "frozen_at": "2026-12-05T02:09:37Z"
+    },
+    "559610": {
+      "sh": 3,
+      "sa": 1,
+      "issue": "V",
+      "conf": 42,
+      "second": {
+        "sh": 1,
+        "sa": 2,
+        "issue": "D",
+        "conf": 30
+      },
+      "proba": {
+        "v": 42,
+        "n": 29,
+        "d": 30
+      },
+      "eh": 1493,
+      "ea": 1497,
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "frozen_at": "2026-12-05T02:09:37Z"
+    },
+    "559611": {
+      "sh": 4,
+      "sa": 2,
+      "issue": "V",
+      "conf": 54,
+      "second": {
+        "sh": 4,
+        "sa": 4,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 54,
+        "n": 27,
+        "d": 20
+      },
+      "eh": 1549,
+      "ea": 1437,
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "frozen_at": "2026-12-05T02:09:37Z"
     }
   }
 }

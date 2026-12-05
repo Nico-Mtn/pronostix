@@ -2764,6 +2764,28 @@
       "home": "Nottingham",
       "away": "Brighton Hove",
       "frozen_at": "2026-12-04T19:30:55Z"
+    },
+    "560677": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 4,
+        "issue": "D",
+        "conf": 36
+      },
+      "proba": {
+        "v": 35,
+        "n": 29,
+        "d": 36
+      },
+      "eh": 1545,
+      "ea": 1612,
+      "home": "Brentford",
+      "away": "Man City",
+      "frozen_at": "2026-12-05T02:09:41Z"
     }
   }
 }
