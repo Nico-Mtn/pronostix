@@ -2352,6 +2352,28 @@
       "home": "Stade Rennais",
       "away": "Brest",
       "frozen_at": "2026-12-05T19:00:09Z"
+    },
+    "559607": {
+      "sh": 2,
+      "sa": 1,
+      "issue": "V",
+      "conf": 49,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 49,
+        "n": 28,
+        "d": 24
+      },
+      "eh": 1549,
+      "ea": 1487,
+      "home": "Marseille",
+      "away": "Nice",
+      "frozen_at": "2026-12-06T00:49:32Z"
     }
   }
 }
