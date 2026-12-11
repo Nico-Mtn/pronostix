@@ -2374,6 +2374,28 @@
       "home": "Marseille",
       "away": "Nice",
       "frozen_at": "2026-12-06T00:49:32Z"
+    },
+    "559602": {
+      "sh": 2,
+      "sa": 2,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 6,
+        "sa": 3,
+        "issue": "V",
+        "conf": 36
+      },
+      "proba": {
+        "v": 36,
+        "n": 29,
+        "d": 35
+      },
+      "eh": 1443,
+      "ea": 1504,
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "frozen_at": "2026-12-11T03:59:47Z"
     }
   }
 }
