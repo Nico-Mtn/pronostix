@@ -2396,6 +2396,116 @@
       "home": "Auxerre",
       "away": "Toulouse",
       "frozen_at": "2026-12-11T03:59:47Z"
+    },
+    "559596": {
+      "sh": 2,
+      "sa": 0,
+      "issue": "V",
+      "conf": 55,
+      "second": {
+        "sh": 3,
+        "sa": 3,
+        "issue": "N",
+        "conf": 26
+      },
+      "proba": {
+        "v": 55,
+        "n": 26,
+        "d": 19
+      },
+      "eh": 1664,
+      "ea": 1544,
+      "home": "PSG",
+      "away": "Paris FC",
+      "frozen_at": "2026-12-12T03:52:04Z"
+    },
+    "559595": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 3,
+        "sa": 1,
+        "issue": "V",
+        "conf": 36
+      },
+      "proba": {
+        "v": 36,
+        "n": 29,
+        "d": 35
+      },
+      "eh": 1479,
+      "ea": 1537,
+      "home": "Nice",
+      "away": "RC Lens",
+      "frozen_at": "2026-12-12T03:52:04Z"
+    },
+    "559597": {
+      "sh": 4,
+      "sa": 4,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 3,
+        "issue": "D",
+        "conf": 38
+      },
+      "proba": {
+        "v": 33,
+        "n": 29,
+        "d": 38
+      },
+      "eh": 1387,
+      "ea": 1478,
+      "home": "Angers SCO",
+      "away": "Strasbourg",
+      "frozen_at": "2026-12-12T03:52:04Z"
+    },
+    "559598": {
+      "sh": 6,
+      "sa": 0,
+      "issue": "V",
+      "conf": 54,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 54,
+        "n": 27,
+        "d": 19
+      },
+      "eh": 1505,
+      "ea": 1392,
+      "home": "Brest",
+      "away": "Troyes",
+      "frozen_at": "2026-12-12T03:52:04Z"
+    },
+    "559599": {
+      "sh": 2,
+      "sa": 2,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 2,
+        "sa": 1,
+        "issue": "V",
+        "conf": 37
+      },
+      "proba": {
+        "v": 37,
+        "n": 29,
+        "d": 34
+      },
+      "eh": 1389,
+      "ea": 1442,
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "frozen_at": "2026-12-12T03:52:04Z"
     }
   }
 }
