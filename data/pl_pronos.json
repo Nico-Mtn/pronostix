@@ -2940,6 +2940,116 @@
       "home": "Man City",
       "away": "Chelsea",
       "frozen_at": "2026-12-12T03:52:05Z"
+    },
+    "560682": {
+      "sh": 3,
+      "sa": 1,
+      "issue": "V",
+      "conf": 41,
+      "second": {
+        "sh": 2,
+        "sa": 3,
+        "issue": "D",
+        "conf": 30
+      },
+      "proba": {
+        "v": 41,
+        "n": 29,
+        "d": 30
+      },
+      "eh": 1459,
+      "ea": 1470,
+      "home": "Sunderland",
+      "away": "Nottingham",
+      "frozen_at": "2026-12-13T02:29:19Z"
+    },
+    "560685": {
+      "sh": 5,
+      "sa": 1,
+      "issue": "V",
+      "conf": 49,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 49,
+        "n": 28,
+        "d": 24
+      },
+      "eh": 1542,
+      "ea": 1480,
+      "home": "Brighton Hove",
+      "away": "Everton",
+      "frozen_at": "2026-12-13T02:29:19Z"
+    },
+    "560688": {
+      "sh": 4,
+      "sa": 2,
+      "issue": "V",
+      "conf": 53,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 53,
+        "n": 27,
+        "d": 20
+      },
+      "eh": 1650,
+      "ea": 1548,
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "frozen_at": "2026-12-13T02:29:19Z"
+    },
+    "560687": {
+      "sh": 1,
+      "sa": 2,
+      "issue": "D",
+      "conf": 41,
+      "second": {
+        "sh": 3,
+        "sa": 0,
+        "issue": "V",
+        "conf": 30
+      },
+      "proba": {
+        "v": 30,
+        "n": 29,
+        "d": 41
+      },
+      "eh": 1406,
+      "ea": 1526,
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "frozen_at": "2026-12-13T02:29:19Z"
+    },
+    "560683": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 6,
+        "issue": "D",
+        "conf": 39
+      },
+      "proba": {
+        "v": 32,
+        "n": 29,
+        "d": 39
+      },
+      "eh": 1395,
+      "ea": 1493,
+      "home": "Crystal Palace",
+      "away": "Man United",
+      "frozen_at": "2026-12-13T02:29:19Z"
     }
   }
 }
