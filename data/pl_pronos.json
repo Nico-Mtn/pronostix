@@ -3050,6 +3050,28 @@
       "home": "Crystal Palace",
       "away": "Man United",
       "frozen_at": "2026-12-13T02:29:19Z"
+    },
+    "560684": {
+      "sh": 1,
+      "sa": 0,
+      "issue": "V",
+      "conf": 41,
+      "second": {
+        "sh": 0,
+        "sa": 3,
+        "issue": "D",
+        "conf": 30
+      },
+      "proba": {
+        "v": 41,
+        "n": 29,
+        "d": 30
+      },
+      "eh": 1473,
+      "ea": 1481,
+      "home": "Hull City",
+      "away": "Tottenham",
+      "frozen_at": "2026-12-14T02:16:18Z"
     }
   }
 }
