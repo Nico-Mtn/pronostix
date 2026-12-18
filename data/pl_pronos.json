@@ -3160,6 +3160,28 @@
       "home": "Bournemouth",
       "away": "Coventry City",
       "frozen_at": "2026-12-18T16:33:35Z"
+    },
+    "560700": {
+      "sh": 3,
+      "sa": 2,
+      "issue": "V",
+      "conf": 50,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 50,
+        "n": 27,
+        "d": 22
+      },
+      "eh": 1550,
+      "ea": 1471,
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "frozen_at": "2026-12-18T20:54:03Z"
     }
   }
 }
