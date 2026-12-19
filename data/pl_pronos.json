@@ -3248,6 +3248,28 @@
       "home": "Sunderland",
       "away": "Crystal Palace",
       "frozen_at": "2026-12-19T15:38:52Z"
+    },
+    "560699": {
+      "sh": 4,
+      "sa": 3,
+      "issue": "V",
+      "conf": 61,
+      "second": {
+        "sh": 0,
+        "sa": 0,
+        "issue": "N",
+        "conf": 25
+      },
+      "proba": {
+        "v": 61,
+        "n": 25,
+        "d": 15
+      },
+      "eh": 1657,
+      "ea": 1481,
+      "home": "Arsenal",
+      "away": "Man United",
+      "frozen_at": "2026-12-19T19:26:23Z"
     }
   }
 }
