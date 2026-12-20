@@ -3270,6 +3270,28 @@
       "home": "Arsenal",
       "away": "Man United",
       "frozen_at": "2026-12-19T19:26:23Z"
+    },
+    "560701": {
+      "sh": 2,
+      "sa": 2,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 2,
+        "sa": 0,
+        "issue": "V",
+        "conf": 38
+      },
+      "proba": {
+        "v": 38,
+        "n": 29,
+        "d": 33
+      },
+      "eh": 1501,
+      "ea": 1538,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "frozen_at": "2026-12-20T22:57:44Z"
     }
   }
 }
