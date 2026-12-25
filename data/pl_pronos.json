@@ -3292,6 +3292,116 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "frozen_at": "2026-12-20T22:57:44Z"
+    },
+    "560702": {
+      "sh": 2,
+      "sa": 0,
+      "issue": "V",
+      "conf": 43,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 43,
+        "n": 28,
+        "d": 28
+      },
+      "eh": 1552,
+      "ea": 1542,
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "frozen_at": "2026-12-25T17:26:41Z"
+    },
+    "560705": {
+      "sh": 6,
+      "sa": 3,
+      "issue": "V",
+      "conf": 43,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 43,
+        "n": 28,
+        "d": 28
+      },
+      "eh": 1464,
+      "ea": 1454,
+      "home": "Everton",
+      "away": "Sunderland",
+      "frozen_at": "2026-12-25T17:26:41Z"
+    },
+    "560708": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 2,
+        "issue": "D",
+        "conf": 39
+      },
+      "proba": {
+        "v": 32,
+        "n": 29,
+        "d": 39
+      },
+      "eh": 1452,
+      "ea": 1555,
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "frozen_at": "2026-12-25T17:26:41Z"
+    },
+    "560709": {
+      "sh": 1,
+      "sa": 1,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 2,
+        "issue": "D",
+        "conf": 36
+      },
+      "proba": {
+        "v": 35,
+        "n": 29,
+        "d": 36
+      },
+      "eh": 1464,
+      "ea": 1535,
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "frozen_at": "2026-12-25T17:26:41Z"
+    },
+    "560711": {
+      "sh": 0,
+      "sa": 3,
+      "issue": "D",
+      "conf": 45,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 28
+      },
+      "proba": {
+        "v": 26,
+        "n": 28,
+        "d": 45
+      },
+      "eh": 1377,
+      "ea": 1539,
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "frozen_at": "2026-12-25T17:26:41Z"
     }
   }
 }
