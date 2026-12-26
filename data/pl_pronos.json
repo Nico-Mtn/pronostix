@@ -3490,6 +3490,28 @@
       "home": "Man United",
       "away": "Nottingham",
       "frozen_at": "2026-12-26T16:43:23Z"
+    },
+    "560704": {
+      "sh": 1,
+      "sa": 4,
+      "issue": "D",
+      "conf": 55,
+      "second": {
+        "sh": 3,
+        "sa": 3,
+        "issue": "N",
+        "conf": 26
+      },
+      "proba": {
+        "v": 19,
+        "n": 26,
+        "d": 55
+      },
+      "eh": 1410,
+      "ea": 1662,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "frozen_at": "2026-12-26T20:34:08Z"
     }
   }
 }
