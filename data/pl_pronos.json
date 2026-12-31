@@ -3732,6 +3732,28 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "frozen_at": "2026-12-29T23:49:20Z"
+    },
+    "560724": {
+      "sh": 3,
+      "sa": 0,
+      "issue": "V",
+      "conf": 52,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 52,
+        "n": 27,
+        "d": 21
+      },
+      "eh": 1547,
+      "ea": 1452,
+      "home": "Leeds United",
+      "away": "Everton",
+      "frozen_at": "2026-12-31T23:47:33Z"
     }
   }
 }
