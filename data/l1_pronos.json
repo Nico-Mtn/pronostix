@@ -2572,6 +2572,28 @@
       "home": "Olympique Lyon",
       "away": "Marseille",
       "frozen_at": "2026-12-13T02:29:14Z"
+    },
+    "559587": {
+      "sh": 2,
+      "sa": 2,
+      "issue": "N",
+      "conf": 29,
+      "second": {
+        "sh": 0,
+        "sa": 1,
+        "issue": "D",
+        "conf": 37
+      },
+      "proba": {
+        "v": 34,
+        "n": 29,
+        "d": 37
+      },
+      "eh": 1488,
+      "ea": 1569,
+      "home": "Brest",
+      "away": "Marseille",
+      "frozen_at": "2027-01-01T18:39:25Z"
     }
   }
 }
