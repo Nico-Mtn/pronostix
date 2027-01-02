@@ -2594,6 +2594,94 @@
       "home": "Brest",
       "away": "Marseille",
       "frozen_at": "2027-01-01T18:39:25Z"
+    },
+    "559588": {
+      "sh": 0,
+      "sa": 5,
+      "issue": "D",
+      "conf": 43,
+      "second": {
+        "sh": 5,
+        "sa": 2,
+        "issue": "V",
+        "conf": 29
+      },
+      "proba": {
+        "v": 29,
+        "n": 28,
+        "d": 43
+      },
+      "eh": 1409,
+      "ea": 1547,
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "frozen_at": "2027-01-02T00:23:21Z"
+    },
+    "559589": {
+      "sh": 3,
+      "sa": 2,
+      "issue": "V",
+      "conf": 53,
+      "second": {
+        "sh": 2,
+        "sa": 2,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 53,
+        "n": 27,
+        "d": 20
+      },
+      "eh": 1504,
+      "ea": 1399,
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "frozen_at": "2027-01-02T00:23:21Z"
+    },
+    "559590": {
+      "sh": 4,
+      "sa": 0,
+      "issue": "V",
+      "conf": 50,
+      "second": {
+        "sh": 3,
+        "sa": 3,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 50,
+        "n": 27,
+        "d": 22
+      },
+      "eh": 1546,
+      "ea": 1468,
+      "home": "Monaco",
+      "away": "Nice",
+      "frozen_at": "2027-01-02T00:23:21Z"
+    },
+    "559592": {
+      "sh": 2,
+      "sa": 1,
+      "issue": "V",
+      "conf": 51,
+      "second": {
+        "sh": 1,
+        "sa": 1,
+        "issue": "N",
+        "conf": 27
+      },
+      "proba": {
+        "v": 51,
+        "n": 27,
+        "d": 22
+      },
+      "eh": 1523,
+      "ea": 1443,
+      "home": "Lorient",
+      "away": "Auxerre",
+      "frozen_at": "2027-01-02T00:23:21Z"
     }
   }
 }
